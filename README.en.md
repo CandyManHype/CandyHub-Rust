@@ -21,6 +21,6 @@ Each approval covers one app on one PC. Cloudflare processes the request and the
 
 ## Updates and offline use
 
-CandyHub verifies the signed package information before launching setup. Downloads require an internet connection. Installed apps check access at startup and every 15 minutes. You can use them offline for up to 24 hours after the last successful check. An earlier expiration date still applies offline. Access ends when the app confirms a suspension or revocation.
+CandyHub verifies the signed package information before launching setup. Downloads require an internet connection. Approved apps verify the saved approval on your PC at startup. Each approval is checked online once a day, even if you restart the app. If the app stays open, renewal starts up to 15 seconds before the deadline. Offline access lasts up to 24 hours after the last successful check. An earlier expiration date still applies offline. Access ends when the app confirms a suspension or revocation.
 
 ![Language and device information in CandyHub settings with sample data](images/CandyHub/02-settings.png)
