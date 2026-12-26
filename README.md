@@ -1,6 +1,6 @@
 # CandyHub
 
-**Windows x64 · Version 1.0.1** · [English](README.en.md)
+**Windows x64 · Version 1.0.2** · [English](README.en.md)
 
 Installiere, öffne und aktualisiere deine Apps direkt in CandyHub. Der Hub ist kostenlos und startet ohne Lizenzcode.
 
