@@ -1,26 +1,23 @@
 # CandyHub
 
-**Windows x64 · Version 1.0.2** · [Deutsch](README.md)
+**Free · Windows x64 · Version 1.1.0** · [Deutsch](README.md)
 
-Install, open and update your apps in CandyHub. The hub is free and starts without a license code.
+Use CandyHub to install, launch and update CandyTool, CandyTweak and CandyRacing. All four apps are free to use without signing in.
 
-[**Download CandyHub for Windows**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)
+[**CandyHub for Windows · Releases**](https://github.com/CandyManHype/CandyHub-Rust/releases)
 
-You only need **CandyHub-Setup.exe**. CandyHub uses the JSON file in the release to verify updates automatically.
+Once released, download only **CandyHub-Setup.exe**. Use the same setup to upgrade from an earlier version. Screenshots show sample data.
 
 ![My apps in CandyHub with sample data](images/CandyHub/01-my-apps.png)
 
-## Request access to an app
+## Updates
 
-1. Go to **My apps** and choose **Request access** on the app you want.
-2. Enter your name or alias. CandyHub adds your PC ID.
-3. Send your request. The hub shows its status and retrieves approval automatically.
-4. Once you see **Approved**, install the app directly from the hub.
+Use **My apps** in the hub to check for updates. CandyHub verifies the signed package details before installation. You decide when to install an update.
 
-Each approval covers one app on one PC. Cloudflare processes the request and the operator receives a private Discord notification. You do not need a Discord account. Only share your PC ID and approval details through the request form in the hub.
+When installed in the default folder, CandyHub can check for updates at Windows sign-in and every four hours. You can turn off these notifications in **Settings**.
 
-## Updates and offline use
+![CandyHub settings with sample data](images/CandyHub/02-settings.png)
 
-CandyHub verifies the signed package information before launching setup. Downloads require an internet connection. Approved apps verify the saved approval on your PC at startup. Each approval is checked online once a day, even if you restart the app. If the app stays open, renewal starts up to 15 seconds before the deadline. Offline access lasts up to 24 hours after the last successful check. An earlier expiration date still applies offline. Access ends when the app confirms a suspension or revocation.
+## Diagnostics and feedback
 
-![Language and device information in CandyHub settings with sample data](images/CandyHub/02-settings.png)
+Use **Send diagnostics** or **Give feedback** to contact the operator without a Discord account. Cloudflare processes your report as a private ticket. The original goes to a private Discord channel. A redacted excerpt may be sent to AI models only after explicit approval by the operator. Do not include credentials.
