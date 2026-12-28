@@ -1,0 +1,65 @@
+[English](CandyTool.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
+
+# CandyTool 1.1.3
+
+**Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
+
+## Was passiert zwischen zwei Bildern?
+
+Die Bildrate ist hoch und trotzdem stockt es? Auch bei einem guten Durchschnitt können einzelne Bilder zu lange brauchen. Blende **Frametime, FPS und 1 % Low** ein und schau beim nächsten Ruckler auf die Kurve. Dazu siehst du, wie heiß die GPU wird und wie viel Speicher belegt ist.
+
+![FPS-Limit für ein einzelnes Spiel mit Messkurve](images/CandyTool/limiter_game.png)
+
+**Probier es aus.** Fahre dieselbe Strecke zweimal, einmal mit und einmal ohne FPS-Limit. Starte die Benchmark-Aufzeichnung per Tastenkürzel. Vergleiche die Durchläufe und prüfe, ob die Bildzeiten gleichmäßiger werden. Sitzungsberichte und Verlauf helfen dir, ältere Ergebnisse wiederzufinden. Kopiere eine Ergebniskarte als Bild, speichere sie als PNG oder teile sie per E-Mail oder über Discord.
+
+## Dein Overlay, vom schmalen Balken bis zur Kachelansicht
+
+![Telemetrieleiste mit CPU, GPU, RAM und FPS](images/CandyTool/overlay_03_Telemetrie.png)
+
+Wähle Sensoren für CPU, GPU, Arbeitsspeicher, Bildrate und DLSS aus. Sortiere sie, passe Namen, Warnschwellen und Darstellung an und speichere verschiedene Sensor-Sets. So kann beim Spielen eine Zeile reichen, während du beim Testen auch Hotspot, Leistungsaufnahme und VRAM siehst.
+
+![Sensorauswahl mit Vorschau und Reihenfolge im Overlay](images/CandyTool/sensors.png)
+
+Wähle ein Design, ändere Farben, Größe, Transparenz und Position und speichere deine Variante. Mit Tastenkürzeln kannst du die Anzeige im Spiel ein- und ausblenden.
+
+![Designs, eigene Farben und Positionierung](images/CandyTool/design.png)
+
+## Ein Profil pro Spiel
+
+Für das Rennspiel möchtest du ein festes Limit, für dein nächstes Abenteuer HDR? Wähle das Spiel in der Bibliothek aus und lege fest, welche Einstellungen es vom Standard übernimmt. Beim Spielstart kann CandyTool das Profil automatisch wechseln.
+
+![Spielprofil mit Sensor-Set, Lüftern, HDR und Bildrate](images/CandyTool/games_profile.png)
+
+- **Bildrate und Monitor.** Setze ein globales oder individuelles Limit, orientiere dich an der Bildwiederholrate oder lasse die FPS frei. Für unterstützte Systeme gibt es NVIDIA-Treiberlimits, RTSS und Optionen für G-SYNC, V-Sync und Bildverdopplung (LFC).
+- **HDR.** Aktiviere HDR für ausgewählte Spiele oder schalte es manuell um. Wähle den Bildschirm und lege fest, was nach Spielende passieren soll.
+- **DLSS, FSR und XeSS.** Prüfe Spielordner und Versionen, tausche unterstützte Upscaler-Dateien und stelle Originale wieder her. Für NVIDIA gibt es außerdem Treibervorgaben für Super Resolution, Ray Reconstruction und Frame Generation. Über **Profil einrichten** wählst du eigene NVIDIA-Vorgaben, ohne Spieldateien zu ändern. Der Dateitausch bei Anti-Cheat ist standardmäßig aus. Die Freigabe gilt für alle geschützten Spiele, jeden Tausch bestätigst du einzeln. Beachte die Spielregeln.
+
+![Installierte Upscaler und NVIDIA-Vorgaben für ein Spiel](images/CandyTool/upscaler_game.png)
+
+## Takt, Kühlung und Licht
+
+**GPU-Tuning.** Prüfe Kartendaten und verfügbare Regler. Je nach Grafikkarte kannst du Takt, Speicher, Leistungslimit und GPU-Lüfter einstellen. Für unterstützte Karten gibt es eine Spannungs-Frequenz-Kurve, Undervolting und Auto-Tuning. Prüfe Änderungen auf Stabilität. Die Werte im Bild sind keine Empfehlung.
+
+![Spannungs-Frequenz-Kurve mit ausgewähltem Punkt](images/CandyTool/tuning_vf.png)
+
+**Lüfter und Pumpe.** Kalibriere erkannte Ausgänge, wähle feste Drehzahlvorgaben oder temperaturabhängige Kurven und speichere Profile. Du kannst einzelne Ausgänge wieder an BIOS oder Treiber zurückgeben.
+
+![Lüfterprofil mit Ausgängen, Regelung und Drehzahlen](images/CandyTool/fans.png)
+
+**RGB.** Wähle erkannte Geräte und Anschlüsse einzeln aus oder gib ihnen einen gemeinsamen Effekt. Kombiniere Farben, Helligkeit und Animationen oder lass die Temperatur den Farbton bestimmen.
+
+![Beleuchtungszonen und Effekte](images/CandyTool/rgb.png)
+
+## Was braucht dein PC?
+
+Der **Systemcheck** zeigt fehlende Komponenten und Berechtigungen. GPU-Werte, CPU-Auslastung, RAM und FPS funktionieren auch ohne PawnIO. Für CPU-Temperatur, CPU-Leistung, Mainboard-Werte und die Steuerung von Mainboard-Lüftern und Pumpe brauchst du den PawnIO-Treiber. Hardware, Treiber, Spiel und Bildschirm bestimmen, welche Optionen verfügbar sind.
+
+In den Einstellungen findest du Treiberhilfe, Autostart, Tastenkürzel, Datenexport, Import und Zurücksetzen. Für Erkennungsprobleme gibt es eigene Diagnosen für Lüfter und RGB.
+
+---
+
+Öffne nach der Installation **Meine Apps** in CandyHub.
+
+[**CandyHub für Windows herunterladen →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Versionshinweise](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
+
+[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)

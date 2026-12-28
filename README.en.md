@@ -1,23 +1,49 @@
+[Deutsch](README.md)　/　**Home** · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
+
 # CandyHub
 
-**Free · Windows x64 · Version 1.1.0** · [Deutsch](README.md)
+**Free · Windows x64 · No sign-up**
 
-Use CandyHub to install, launch and update CandyTool, CandyTweak and CandyRacing. All four apps are free to use without signing in.
+What would you like to try first? Check how smoothly your game runs, clean up Windows or put a pit wall on your second screen. **CandyHub** lets you install just the apps you want.
 
-[**CandyHub for Windows · Releases**](https://github.com/CandyManHype/CandyHub-Rust/releases)
+[**Download CandyHub for Windows →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-Once released, download only **CandyHub-Setup.exe**. Use the same setup to upgrade from an earlier version. Screenshots show sample data.
+![My apps with CandyTool, CandyTweak and CandyRacing](images/CandyHub/01-my-apps.en.png)
 
-![My apps in CandyHub with sample data](images/CandyHub/01-my-apps.png)
+*Screenshots use sample data, including the version numbers on the three app cards.*
 
-## Updates
+## CandyTool · What caused that stutter?
 
-Use **My apps** in the hub to check for updates. CandyHub verifies the signed package details before installation. You decide when to install an update.
+The frame rate looks fine, yet the game stutters at the same corner every lap. Check frame times and GPU load, then compare two runs. Save the frame cap that works best for this game.
 
-When installed in the default folder, CandyHub can check for updates at Windows sign-in and every four hours. You can turn off these notifications in **Settings**.
+![Overlay gallery with colour controls and live preview](images/CandyTool/design.en.png)
 
-![CandyHub settings with sample data](images/CandyHub/02-settings.png)
+[**Explore game profiles, DLSS, HDR, fans and GPU tuning →**](CandyTool.en.md)
 
-## Diagnostics and feedback
+## CandyTweak · What starts with Windows?
 
-Use **Send diagnostics** or **Give feedback** to contact the operator without a Discord account. Cloudflare processes your report as a private ticket. The original goes to a private Discord channel. A redacted excerpt may be sent to AI models only after explicit approval by the operator. Do not include credentials.
+See what is running in the background. Choose what launches at sign-in, which apps to keep and which Windows settings to change.
+
+![Background processes, services and startup items](images/CandyTweak/background.en.png)
+
+[**Explore privacy, gaming and custom Windows installation media →**](CandyTweak.en.md)
+
+## CandyRacing · One more lap or pit now?
+
+How much fuel will you have at pit entry? Where will you rejoin? Plan your stop with fuel use, gaps and weather in view. For **iRacing and Le Mans Ultimate**.
+
+![Pitwall strategy view with fuel window and weather](images/CandyRacing/pitwall-strategy-1920x1080.en.png)
+
+[**See the overlays, dashboards, spotter and lap analysis →**](CandyRacing.en.md)
+
+## Getting started
+
+1. Download [CandyHub-Setup.exe](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe). The same installer works for upgrades.
+2. Open **My apps** and install your favourites.
+3. Launch an app from its card. You can close the hub while it runs.
+
+[**Inside CandyHub · Updates, settings and private support →**](CandyHub.en.md)
+
+---
+
+**Versions shown**　CandyHub 1.1.2 · CandyTool 1.1.3 · CandyTweak 1.1.2 · CandyRacing 1.2.0

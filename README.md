@@ -1,23 +1,49 @@
+[English](README.en.md)　/　**Start** · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
+
 # CandyHub
 
-**Kostenlos · Windows x64 · Version 1.1.0** · [English](README.en.md)
+**Kostenlos · Windows x64 · Ohne Anmeldung**
 
-Mit CandyHub installierst, startest und aktualisierst du CandyTool, CandyTweak und CandyRacing. Alle vier Apps kannst du kostenlos und ohne Anmeldung nutzen.
+Was möchtest du heute ausprobieren? Miss, wie flüssig dein Spiel läuft, räume Windows auf oder hol dir die Boxenmauer auf den zweiten Bildschirm. Mit **CandyHub** installierst du genau die Apps, die du dafür brauchst.
 
-[**CandyHub für Windows · Releases**](https://github.com/CandyManHype/CandyHub-Rust/releases)
+[**CandyHub für Windows herunterladen →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Versionshinweise](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-Lade nach Veröffentlichung nur **CandyHub-Setup.exe** herunter. Auch für den Umstieg von einer älteren Version genügt das neue Hub-Setup. Die Bilder zeigen Beispieldaten.
+![Meine Apps mit CandyTool, CandyTweak und CandyRacing](images/CandyHub/01-my-apps.png)
 
-![CandyHub unter „Meine Apps“ mit Beispieldaten](images/CandyHub/01-my-apps.png)
+*Die Bilder zeigen Beispieldaten. Auch die Versionsnummern auf den drei App-Karten sind Beispiele.*
 
-## Updates
+## CandyTool · Woher kommt der Ruckler?
 
-Im Hub findest du unter **Meine Apps** die Update-Schaltflächen. Vor jeder Installation prüft CandyHub die signierten Paketdaten. Du entscheidest, wann du ein Update installierst.
+Die FPS sehen gut aus, aber eine Kurve im Spiel ruckelt immer wieder? Blende die Bildzeiten ein, beobachte die GPU und vergleiche zwei Durchläufe. Dein Spielprofil merkt sich das passende FPS-Limit.
 
-Bei einer Installation im Standardordner kann CandyHub unter Windows nach der Anmeldung und alle vier Stunden nach neuen Versionen suchen. Die Hinweise kannst du in den **Einstellungen** ausschalten.
+![Overlay-Galerie mit Farbauswahl und Vorschau](images/CandyTool/design.png)
 
-![CandyHub-Einstellungen mit Beispieldaten](images/CandyHub/02-settings.png)
+[**Spielprofile, DLSS, HDR, Lüfter und GPU-Tuning entdecken →**](CandyTool.md)
 
-## Diagnose und Feedback
+## CandyTweak · Was startet alles mit Windows?
 
-Über **Diagnose senden** und **Feedback geben** erreichst du den Betreiber ohne Discord-Konto. Cloudflare verarbeitet deine Meldung als privates Ticket. Das Original landet in einem privaten Discord-Kanal. Nur nach ausdrücklicher Freigabe durch den Betreiber kann ein bereinigter Auszug an KI-Modelle gehen. Bitte sende keine Zugangsdaten.
+Sieh nach, welche Programme im Hintergrund laufen. Entscheide, was beim Anmelden starten darf, welche Apps du behalten willst und welche Windows-Einstellungen du ändern möchtest.
+
+![Hintergrundprozesse, Dienste und Autostart im Überblick](images/CandyTweak/background.png)
+
+[**Von Privatsphäre und Gaming bis zur eigenen Windows-ISO →**](CandyTweak.md)
+
+## CandyRacing · Noch eine Runde oder jetzt an die Box?
+
+Was bleibt bei der Boxeneinfahrt im Tank? Wo kommst du wieder raus? Plane deinen Stopp mit Verbrauch, Abständen und Wetter im Blick. Für **iRacing und Le Mans Ultimate**.
+
+![Pitwall in der Strategieansicht mit Tankfenster und Wetter](images/CandyRacing/pitwall-strategy-1920x1080.png)
+
+[**Overlays, Cockpits, Spotter und Rundenanalyse ansehen →**](CandyRacing.md)
+
+## So legst du los
+
+1. Lade [CandyHub-Setup.exe](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe) herunter. Auch für den Umstieg von einer älteren Version reicht dieses Setup.
+2. Öffne **Meine Apps** und installiere deine Auswahl.
+3. Starte die App direkt von ihrer Karte aus. Du kannst den Hub danach schließen.
+
+[**CandyHub im Detail · Updates, Einstellungen und privater Support →**](CandyHub.md)
+
+---
+
+**Gezeigte Versionen**　CandyHub 1.1.2 · CandyTool 1.1.3 · CandyTweak 1.1.2 · CandyRacing 1.2.0
