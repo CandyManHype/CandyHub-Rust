@@ -1,6 +1,6 @@
 [English](CandyTweak-Catalog.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
 
-# CandyTweak 1.1.2 · Einstellungen
+# CandyTweak 1.2.2 · Einstellungen
 
 Diese Liste enthält die mitgelieferten Windows-Tweaks. Suche mit **Strg + F** nach einem Begriff und öffne den Eintrag in CandyTweak für Details und Hinweise. Je nach Windows-Version und Katalog-Update kann die Auswahl abweichen.
 

@@ -1,6 +1,6 @@
 [English](CandyTweak.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · **CandyTweak** · [CandyRacing](CandyRacing.md)
 
-# CandyTweak 1.1.2
+# CandyTweak 1.2.2
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
 
@@ -40,7 +40,8 @@ Nach der Installation eines Programms läuft plötzlich ein neuer Dienst. Beim A
 ## Was läuft mit, was kann weg?
 
 - **Hintergrund.** Prüfe laufende Programme, Speicherverbrauch und Dienste. Beende ausgewählte Prozesse oder ändere das Startverhalten eines Dienstes.
-- **Autostart.** Filtere aktive und deaktivierte Einträge. Schalte Programme für die nächste Anmeldung aus oder wieder ein.
+- **Autostart.** Verwalte Programme, Dienste und geplante Aufgaben einzeln oder in Gruppen.
+- **Startsperre.** Unter „Hintergrund“ kannst du den Start geeigneter Programme für dein Windows-Konto sperren. Die Sperre lässt sich getrennt vom Autostart zurücknehmen.
 - **Aufräumen.** Lass temporäre Dateien, Fehlerberichte, Update-Reste und Shader-Caches prüfen. Sieh vor dem Löschen, wie viel Platz die Auswahl belegt.
 
 ![Hintergrundprogramme, Dienste und Speicherverbrauch](images/CandyTweak/background.png)

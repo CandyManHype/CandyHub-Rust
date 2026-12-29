@@ -1,6 +1,6 @@
 [Deutsch](CandyTweak.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · **CandyTweak** · [CandyRacing](CandyRacing.en.md)
 
-# CandyTweak 1.1.2
+# CandyTweak 1.2.2
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
 
@@ -40,7 +40,8 @@ A new service appears after you install a program. A window opens every time you
 ## What’s running and what can go?
 
 - **Background.** Inspect running programs, memory usage and services. End selected processes or adjust a service’s startup behaviour.
-- **Startup apps.** Filter enabled and disabled entries. Turn programs off or back on for your next sign-in.
+- **Startup apps.** Manage programs, services and scheduled tasks individually or in groups.
+- **Launch blocking.** In Background, you can block eligible programs from starting under your Windows account and undo the block independently of the startup setting.
 - **Clean up.** Scan temporary files, crash reports, update leftovers and shader caches. Check how much space the selected items occupy before deleting them.
 
 ![Background programs, services and memory usage](images/CandyTweak/background.en.png)

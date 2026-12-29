@@ -1,6 +1,6 @@
 [Deutsch](CandyRacing.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · **CandyRacing**
 
-# CandyRacing 1.2.0
+# CandyRacing 1.2.2
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
 
@@ -36,15 +36,13 @@ Five minutes left. The gap behind is shrinking, fuel is tight and a faster class
 
 Cycle through pages on supported **cockpit displays** or show just the panel. Add tyre data, delta, pedals and steering traces. **Coach inputs** compares two shared driver signals in the same session. In iRacing you can also check the setup name and modification status, and track distance by car, session and day.
 
+Adjust background opacity to blend a cockpit display into your setup. The car selector changes the preview without affecting the design of your other overlays.
+
 ## Race engineer · Beta
 
 **Pitwall** brings the race to a separate screen. Switch between overview, timing and strategy. You can follow gaps and pit windows in portrait orientation too.
 
 ![Pitwall with standings, relative gaps, fuel planning and weather](images/CandyRacing/pitwall-1920x1080.en.png)
-
-The **iRacing spotter** works offline with Kai or Mara. It calls out cars alongside and can report flags, lap times, gaps, fuel and time remaining. Choose German or English, voice, volume and call frequency.
-
-![Radio calls and announcement settings](images/CandyRacing/spotter-general.en.png)
 
 **Lap analysis.** Are you braking later than on your reference lap or getting on the throttle earlier? Compare two laps, follow the traces and jump to a corner. Open Garage 61 CSV exports or set up optional Garage 61 access.
 

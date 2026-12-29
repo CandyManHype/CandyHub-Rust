@@ -1,6 +1,6 @@
 [English](CandyRacing.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · [CandyTweak](CandyTweak.md) · **CandyRacing**
 
-# CandyRacing 1.2.0
+# CandyRacing 1.2.2
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
 
@@ -36,15 +36,13 @@ Noch fünf Minuten. Der Abstand nach hinten schrumpft, der Tank wird knapp und d
 
 Blättere durch die Seiten unterstützter **Cockpit-Displays** oder zeige nur das Display. Ergänze Reifenwerte, Delta, Pedale und Lenkung mit Eingabeverlauf. **Coach-Inputs** vergleicht zwei freigegebene Fahrersignale derselben Sitzung. In iRacing siehst du auch Setup-Name und Änderungsstatus und kannst die gefahrenen Kilometer pro Auto, Sitzung und Tag verfolgen.
 
+Passe die Hintergrunddeckkraft an dein Cockpit an. Über die Fahrzeugauswahl wechselst du die Vorschau, ohne dabei das Design der anderen Overlays zu ändern.
+
 ## Renningenieur · Beta
 
 **Pitwall** bündelt das Rennen auf einem eigenen Bildschirm. Wähle die Übersicht, die Zeitnahme oder die Strategieansicht. Auch im Hochformat kannst du Abstände und Boxenfenster verfolgen.
 
 ![Pitwall mit Klassement, Relative, Tankplanung und Wetter](images/CandyRacing/pitwall-1920x1080.png)
-
-Der **iRacing-Spotter** spricht mit Kai oder Mara auch offline. Er meldet Autos neben dir und funkt auf Wunsch Flaggen, Rundenzeiten, Abstände, Spritbedarf und Restzeit. Wähle Deutsch oder Englisch, Stimme, Lautstärke und Häufigkeit der Ansagen.
-
-![Funkmeldungen und Auswahl der Ansagen](images/CandyRacing/spotter-general.png)
 
 **Rundenanalyse.** Bremst du später als auf deiner Referenzrunde oder gehst du früher aufs Gas? Vergleiche zwei Runden, folge den Kurven im Diagramm und springe zum jeweiligen Streckenabschnitt. Öffne CSV-Exporte aus Garage 61 oder richte den optionalen Garage-61-Zugang ein.
 

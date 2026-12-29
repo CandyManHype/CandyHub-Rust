@@ -1,6 +1,6 @@
 [English](CandyHub.en.md)　/　[Start](README.md) · **CandyHub** · [CandyTool](CandyTool.md) · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
 
-# CandyHub 1.1.2
+# CandyHub 1.2.2
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
 
@@ -11,6 +11,8 @@ Du willst nur die Rundenanalyse ausprobieren? Installiere CandyRacing. Möchtest
 ![Die drei App-Karten unter Meine Apps](images/CandyHub/01-my-apps.png)
 
 **Meine Apps** zeigt den Installationsstand jeder App. Hier kannst du sie installieren, öffnen und einzeln aktualisieren. Geöffnete Apps laufen weiter, wenn du CandyHub schließt. Die Versionsnummern auf den Karten sind Beispieldaten.
+
+Ziehe eine Karte am Griff oder Logo an die gewünschte Stelle. Beim Loslassen speichert CandyHub die Reihenfolge. Mit Esc brichst du ab.
 
 - [CandyTool](CandyTool.md) für Sensoren, Spielprofile und Hardware
 - [CandyTweak](CandyTweak.md) für Windows, Apps und Installationsmedien

@@ -1,6 +1,6 @@
 [Deutsch](CandyHub.md)　/　[Home](README.en.md) · **CandyHub** · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
 
-# CandyHub 1.1.2
+# CandyHub 1.2.2
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
 
@@ -11,6 +11,8 @@ Just want to compare laps? Install CandyRacing. If you later want to investigate
 ![The three app cards in My apps](images/CandyHub/01-my-apps.en.png)
 
 **My apps** shows the installation status of each app. Install, open and update each one independently. Closing CandyHub leaves running apps open. The version numbers on the cards are examples.
+
+Drag a card by its handle or logo to change the order. Drop it to save, or press Esc to cancel.
 
 - [CandyTool](CandyTool.en.md) for sensors, game profiles and hardware
 - [CandyTweak](CandyTweak.en.md) for Windows, apps and installation media

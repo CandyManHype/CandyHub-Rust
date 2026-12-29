@@ -34,7 +34,7 @@ How much fuel will you have at pit entry? Where will you rejoin? Plan your stop 
 
 ![Pitwall strategy view with fuel window and weather](images/CandyRacing/pitwall-strategy-1920x1080.en.png)
 
-[**See the overlays, dashboards, spotter and lap analysis →**](CandyRacing.en.md)
+[**See the overlays, dashboards, Pitwall and lap analysis →**](CandyRacing.en.md)
 
 ## Getting started
 
@@ -46,4 +46,6 @@ How much fuel will you have at pit entry? Where will you rejoin? Plan your stop 
 
 ---
 
-**Versions shown**　CandyHub 1.1.2 · CandyTool 1.1.3 · CandyTweak 1.1.2 · CandyRacing 1.2.0
+**Current release**　1.2.2 for all four apps · [Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/tag/v1.2.2)
+
+**Screenshots from**　CandyHub 1.1.2 · CandyTool 1.1.3 · CandyTweak 1.1.2 · CandyRacing 1.2.0
