@@ -1,6 +1,6 @@
 [English](CandyTool.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
 
-# CandyTool 1.2.2
+# CandyTool 1.2.4
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
 
@@ -12,9 +12,9 @@ Die Bildrate ist hoch und trotzdem stockt es? Auch bei einem guten Durchschnitt 
 
 **Probier es aus.** Fahre dieselbe Strecke zweimal, einmal mit und einmal ohne FPS-Limit. Starte die Benchmark-Aufzeichnung per Tastenkürzel. Vergleiche die Durchläufe und prüfe, ob die Bildzeiten gleichmäßiger werden. Sitzungsberichte und Verlauf helfen dir, ältere Ergebnisse wiederzufinden. Kopiere eine Ergebniskarte als Bild, speichere sie als PNG oder teile sie per E-Mail oder über Discord.
 
-## Monitor · Beta
+## Monitoring
 
-Behalte Temperaturen, Taktraten und FPS in einem eigenen Fenster im Blick. Wähle eine Vorlage oder ordne Kacheln, Beschriftungen und Kurven selbst an. Speichere je eine Ansicht für Windows und zum Spielen. CandyTool kann automatisch zwischen beiden wechseln.
+Behalte Temperaturen, Taktraten und FPS in einem eigenen Fenster im Blick. Unter Windows zeigt dir der Sensorstatus zu Beginn alle Gruppen in einer Tabelle, im Spiel erscheint die Ansicht „Spiegel“. Wähle eine andere Vorlage oder ordne Kacheln, Beschriftungen und Kurven selbst an. Speichere je eine Ansicht für Windows und zum Spielen. CandyTool kann automatisch zwischen beiden wechseln. Solange das Fenster offen ist, holst du es über sein Symbol im Infobereich neben der Uhr nach vorn.
 
 ## Dein Overlay, vom schmalen Balken bis zur Kachelansicht
 

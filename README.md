@@ -46,6 +46,6 @@ Was bleibt bei der Boxeneinfahrt im Tank? Wo kommst du wieder raus? Plane deinen
 
 ---
 
-**Aktuelle Version**　1.2.2 für alle vier Apps · [Änderungen](https://github.com/CandyManHype/CandyHub-Rust/releases/tag/v1.2.2)
+**Aktuelle Versionen**　CandyTool 1.2.4 · CandyHub, CandyTweak und CandyRacing 1.2.2 · [Änderungen in 1.2.2](https://github.com/CandyManHype/CandyHub-Rust/releases/tag/v1.2.2)
 
 **Bildschirmaufnahmen aus**　CandyHub 1.1.2 · CandyTool 1.1.3 · CandyTweak 1.1.2 · CandyRacing 1.2.0

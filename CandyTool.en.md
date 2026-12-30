@@ -1,6 +1,6 @@
 [Deutsch](CandyTool.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · **CandyTool** · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
 
-# CandyTool 1.2.2
+# CandyTool 1.2.4
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
 
@@ -12,9 +12,9 @@ High frame rate but uneven motion? Two frames can take very different amounts of
 
 **Try it.** Drive the same route twice, once with a frame cap and once without. Start a benchmark with a hotkey. Compare the runs to see whether frame times became more consistent. Session reports and history let you revisit earlier results. Copy a result card as an image, save a PNG or share it by email or via Discord.
 
-## Monitor · Beta
+## Monitoring
 
-Keep an eye on temperatures, clocks and frame rates in a separate window. Start with a template or arrange your own tiles, labels and graphs. Save a layout for Windows and another for games. CandyTool can switch between them automatically.
+Keep an eye on temperatures, clocks and frame rates in a separate window. Out of the box, Sensor status lists every group in a table in Windows, and games show the Mirror view. Pick another template or arrange your own tiles, labels and graphs. Save a layout for Windows and another for games. CandyTool can switch between them automatically. While the window is open, bring it to the front from its icon in the system tray next to the clock.
 
 ## Your overlay, from a slim bar to a grid of tiles
 

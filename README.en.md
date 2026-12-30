@@ -46,6 +46,6 @@ How much fuel will you have at pit entry? Where will you rejoin? Plan your stop 
 
 ---
 
-**Current release**　1.2.2 for all four apps · [Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/tag/v1.2.2)
+**Current releases**　CandyTool 1.2.4 · CandyHub, CandyTweak and CandyRacing 1.2.2 · [Release notes for 1.2.2](https://github.com/CandyManHype/CandyHub-Rust/releases/tag/v1.2.2)
 
 **Screenshots from**　CandyHub 1.1.2 · CandyTool 1.1.3 · CandyTweak 1.1.2 · CandyRacing 1.2.0
