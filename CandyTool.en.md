@@ -1,6 +1,6 @@
 [Deutsch](CandyTool.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · **CandyTool** · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
 
-# CandyTool 1.2.4
+# CandyTool 2.0.0
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
 
@@ -35,6 +35,7 @@ Want a fixed cap for racing and HDR for your next adventure? Pick a game in the 
 ![Game profile with sensors, fans, HDR and frame rate](images/CandyTool/games_profile.en.png)
 
 - **Frame rate and display.** Set a global or per-game cap, match your refresh rate or leave it uncapped. Supported systems offer NVIDIA driver limits, RTSS and options for G-SYNC, V-Sync and low framerate compensation (LFC).
+- **All games at a glance.** Pick the FPS limit, HDR, model and DLSS version of every game right in one table.
 - **HDR.** Switch HDR on for selected games or toggle it manually. Pick the display and decide what happens when the game exits.
 - **DLSS, FSR and XeSS.** Inspect game folders and versions, swap supported upscaler files and restore originals. NVIDIA driver options cover Super Resolution, Ray Reconstruction and Frame Generation. Use **Set up profile** to choose NVIDIA settings without changing game files. File swaps for anti-cheat games are off by default. Enabling them applies to all protected games, with confirmation for each swap. Check the game’s rules.
 
@@ -42,7 +43,7 @@ Want a fixed cap for racing and HDR for your next adventure? Pick a game in the 
 
 ## Clocks, cooling and lighting
 
-**GPU tuning.** Inspect card details and available controls. Depending on your GPU, adjust clocks, memory, power limit and card fans. Supported cards offer voltage/frequency curve editing, undervolting and automatic tuning. Check stability after changes. The example values are for illustration only.
+**GPU tuning.** Inspect card details and available controls. Depending on your GPU, adjust clocks, memory, power limit and card fans. Supported cards offer voltage/frequency curve editing, undervolting and automatic tuning. Live values show the last minute as a graph. Changes only take effect after **Apply**. Check stability afterwards. The example values are for illustration only.
 
 ![Voltage/frequency curve with a selected point](images/CandyTool/tuning_vf.en.png)
 

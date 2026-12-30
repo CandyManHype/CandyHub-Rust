@@ -1,6 +1,6 @@
 [English](CandyTweak.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · **CandyTweak** · [CandyRacing](CandyRacing.md)
 
-# CandyTweak 1.2.2
+# CandyTweak 2.0.0
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
 

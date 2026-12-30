@@ -1,6 +1,6 @@
 [English](CandyTool.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
 
-# CandyTool 1.2.4
+# CandyTool 2.0.0
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
 
@@ -35,6 +35,7 @@ Für das Rennspiel möchtest du ein festes Limit, für dein nächstes Abenteuer 
 ![Spielprofil mit Sensor-Set, Lüftern, HDR und Bildrate](images/CandyTool/games_profile.png)
 
 - **Bildrate und Monitor.** Setze ein globales oder individuelles Limit, orientiere dich an der Bildwiederholrate oder lasse die FPS frei. Für unterstützte Systeme gibt es NVIDIA-Treiberlimits, RTSS und Optionen für G-SYNC, V-Sync und Bildverdopplung (LFC).
+- **Alle Spiele auf einen Blick.** Wähle FPS-Limit, HDR sowie Modell und DLSS-Version für jedes Spiel direkt in einer Tabelle.
 - **HDR.** Aktiviere HDR für ausgewählte Spiele oder schalte es manuell um. Wähle den Bildschirm und lege fest, was nach Spielende passieren soll.
 - **DLSS, FSR und XeSS.** Prüfe Spielordner und Versionen, tausche unterstützte Upscaler-Dateien und stelle Originale wieder her. Für NVIDIA gibt es außerdem Treibervorgaben für Super Resolution, Ray Reconstruction und Frame Generation. Über **Profil einrichten** wählst du eigene NVIDIA-Vorgaben, ohne Spieldateien zu ändern. Der Dateitausch bei Anti-Cheat ist standardmäßig aus. Die Freigabe gilt für alle geschützten Spiele, jeden Tausch bestätigst du einzeln. Beachte die Spielregeln.
 
@@ -42,7 +43,7 @@ Für das Rennspiel möchtest du ein festes Limit, für dein nächstes Abenteuer 
 
 ## Takt, Kühlung und Licht
 
-**GPU-Tuning.** Prüfe Kartendaten und verfügbare Regler. Je nach Grafikkarte kannst du Takt, Speicher, Leistungslimit und GPU-Lüfter einstellen. Für unterstützte Karten gibt es eine Spannungs-Frequenz-Kurve, Undervolting und Auto-Tuning. Prüfe Änderungen auf Stabilität. Die Werte im Bild sind keine Empfehlung.
+**GPU-Tuning.** Prüfe Kartendaten und verfügbare Regler. Je nach Grafikkarte kannst du Takt, Speicher, Leistungslimit und GPU-Lüfter einstellen. Für unterstützte Karten gibt es eine Spannungs-Frequenz-Kurve, Undervolting und Auto-Tuning. Die Live-Werte zeigen den Verlauf der letzten Minute. Änderungen gelten erst nach **Anwenden**. Prüfe sie auf Stabilität. Die Werte im Bild sind keine Empfehlung.
 
 ![Spannungs-Frequenz-Kurve mit ausgewähltem Punkt](images/CandyTool/tuning_vf.png)
 

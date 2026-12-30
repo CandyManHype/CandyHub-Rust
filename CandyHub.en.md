@@ -1,6 +1,6 @@
 [Deutsch](CandyHub.md)　/　[Home](README.en.md) · **CandyHub** · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
 
-# CandyHub 1.2.2
+# CandyHub 2.0.0
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
 
