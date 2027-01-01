@@ -10,6 +10,8 @@ CandyTool opens on **Overview**. The system check and shortcuts are on the left,
 
 ![Overview with graphs and bottom navigation](images/CandyTool/home.en.png)
 
+The demo runs without administrator rights, so the system check shows one issue in this screenshot.
+
 ## What happens between frames?
 
 High frame rate but uneven motion? Two frames can take very different amounts of time to render. Add **frame time, FPS and 1% low** to your overlay and watch the graph when the next hitch hits. Keep an eye on GPU temperature and memory use alongside it.

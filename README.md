@@ -16,7 +16,7 @@ Ruckelt dein Spiel? Startet zu viel mit Windows? In **CandyHub** installierst du
 
 Die FPS sehen gut aus, aber eine Kurve im Spiel ruckelt immer wieder? Blende die Bildzeiten ein, beobachte die GPU und vergleiche zwei Durchläufe. Dein Spielprofil merkt sich das passende FPS-Limit.
 
-![Die Übersicht zeigt Bildzeiten, Temperaturen und aktive Profile](images/CandyTool/home.png)
+![Overlay-Vorschau mit Designs und Einstellungen](images/CandyTool/design.png)
 
 [**Spielprofile, DLSS, HDR, Lüfter und GPU-Tuning entdecken →**](CandyTool.md)
 

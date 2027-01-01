@@ -16,7 +16,7 @@ Does your game stutter? Do too many apps start with Windows? Use **CandyHub** to
 
 The frame rate looks fine, yet the game stutters at the same corner every lap. Check frame times and GPU load, then compare two runs. Save the frame cap that works best for this game.
 
-![Overview with frame times, temperatures and active profiles](images/CandyTool/home.en.png)
+![Overlay preview with designs and settings](images/CandyTool/design.en.png)
 
 [**Explore game profiles, DLSS, HDR, fans and GPU tuning →**](CandyTool.en.md)
 

@@ -10,6 +10,8 @@ CandyTool startet in der **Übersicht**. Links siehst du den Systemcheck und dei
 
 ![Übersicht mit Verlauf und unterer Leiste](images/CandyTool/home.png)
 
+Die Demo läuft ohne Administratorrechte. Deshalb meldet der Systemcheck im Bild einen Punkt.
+
 ## Was passiert zwischen zwei Bildern?
 
 Die Bildrate ist hoch und trotzdem stockt es? Auch bei einem guten Durchschnitt können einzelne Bilder zu lange brauchen. Blende **Frametime, FPS und 1 % Low** ein und schau beim nächsten Ruckler auf die Kurve. Dazu siehst du, wie heiß die GPU wird und wie viel Speicher belegt ist.
