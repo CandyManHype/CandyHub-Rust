@@ -1,22 +1,22 @@
-[Deutsch](README.md)　/　**Home** · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
+[Deutsch](README.md)　/　**Home** · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md)
 
 # CandyHub
 
 **Free · Windows x64 · No sign-up**
 
-What would you like to try first? Check how smoothly your game runs, clean up Windows or put a pit wall on your second screen. **CandyHub** lets you install just the apps you want.
+Does your game stutter? Do too many apps start with Windows? Use **CandyHub** to install **CandyTool** for performance graphs and game profiles or **CandyTweak** for Windows settings and programs. Launch and update each app independently.
 
 [**Download CandyHub for Windows →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-![My apps with CandyTool, CandyTweak and CandyRacing](images/CandyHub/01-my-apps.en.png)
+![My apps with CandyTool and CandyTweak](images/CandyHub/01-my-apps.en.png)
 
-*Screenshots use sample data, including the version numbers on the three app cards.*
+*All screenshots show the public 2.1.0 release with sample data.*
 
 ## CandyTool · What caused that stutter?
 
 The frame rate looks fine, yet the game stutters at the same corner every lap. Check frame times and GPU load, then compare two runs. Save the frame cap that works best for this game.
 
-![Overlay gallery with colour controls and live preview](images/CandyTool/design.en.png)
+![Overview with frame times, temperatures and active profiles](images/CandyTool/home.en.png)
 
 [**Explore game profiles, DLSS, HDR, fans and GPU tuning →**](CandyTool.en.md)
 
@@ -28,14 +28,6 @@ See what is running in the background. Choose what launches at sign-in, which ap
 
 [**Explore privacy, gaming and custom Windows installation media →**](CandyTweak.en.md)
 
-## CandyRacing · One more lap or pit now?
-
-How much fuel will you have at pit entry? Where will you rejoin? Plan your stop with fuel use, gaps and weather in view. For **iRacing and Le Mans Ultimate**.
-
-![Pitwall strategy view with fuel window and weather](images/CandyRacing/pitwall-strategy-1920x1080.en.png)
-
-[**See the overlays, dashboards, Pitwall and lap analysis →**](CandyRacing.en.md)
-
 ## Getting started
 
 1. Download [CandyHub-Setup.exe](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe). The same installer works for upgrades.
@@ -46,6 +38,4 @@ How much fuel will you have at pit entry? Where will you rejoin? Plan your stop 
 
 ---
 
-**Current release**　2.0.0 for all four apps · [Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/tag/v2.0.0)
-
-**Screenshots from**　2.0.0
+**Current release**　2.1.0 for CandyHub, CandyTool and CandyTweak · [Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)

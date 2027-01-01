@@ -1,8 +1,14 @@
-[Deutsch](CandyTool.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · **CandyTool** · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
+[Deutsch](CandyTool.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · **CandyTool** · [CandyTweak](CandyTweak.en.md)
 
-# CandyTool 2.0.0
+# CandyTool 2.1.0
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
+
+## Start with the graphs
+
+CandyTool opens on **Overview**. The system check and shortcuts are on the left, live graphs in the centre and active profiles on the right. Scroll sideways along the bottom bar to reach every section.
+
+![Overview with graphs and bottom navigation](images/CandyTool/home.en.png)
 
 ## What happens between frames?
 
@@ -14,11 +20,15 @@ High frame rate but uneven motion? Two frames can take very different amounts of
 
 ## Monitoring
 
+![Sensor status with current, minimum, maximum and average readings](images/CandyTool/monitor.en.png)
+
 Keep an eye on temperatures, clocks and frame rates in a separate window. Out of the box, Sensor status lists every group in a table in Windows, and games show the Mirror view. Pick another template or arrange your own tiles, labels and graphs. Save a layout for Windows and another for games. CandyTool can switch between them automatically. While the window is open, bring it to the front from its icon in the system tray next to the clock.
 
 ## Your overlay, from a slim bar to a grid of tiles
 
-![Telemetry strip with CPU, GPU, RAM and FPS](images/CandyTool/overlay_03_Telemetrie.en.png)
+Open **Overlay** and narrow down the list on the left using search or the component filters. The preview stays visible even when the in-game overlay is off. Here’s the new **Workbench** design.
+
+![Workbench with CPU, GPU, RAM and FPS](images/CandyTool/workbench.en.png)
 
 Pick CPU, GPU, memory, frame rate and DLSS readings. Reorder them, customise labels, warning thresholds and presentation, and save different sensor sets. A single line might suit a race, while a test run calls for hotspot temperature, power draw and VRAM too.
 
@@ -57,7 +67,7 @@ Want a fixed cap for racing and HDR for your next adventure? Pick a game in the 
 
 ## What does your PC need?
 
-**System check** highlights missing components and permissions. GPU readings, CPU load, RAM and FPS work without PawnIO. CPU temperature, CPU power, motherboard readings, board fan and pump control require the PawnIO driver. Hardware, drivers, game and display determine which options are available.
+The **System check** on the left of Overview highlights missing components and permissions. GPU readings, CPU load, RAM and FPS work without PawnIO. CPU temperature, CPU power, motherboard readings, board fan and pump control require the PawnIO driver. Hardware, drivers, game and display determine which options are available.
 
 Settings include driver help, startup options, hotkeys, data export, import and reset. Dedicated fan and RGB diagnostics help troubleshoot detection.
 
@@ -67,4 +77,4 @@ After installation, open **My apps** in CandyHub.
 
 [**Download CandyHub for Windows →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-[Home](README.en.md) · [CandyHub](CandyHub.en.md) · **CandyTool** · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
+[Home](README.en.md) · [CandyHub](CandyHub.en.md) · **CandyTool** · [CandyTweak](CandyTweak.en.md)

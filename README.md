@@ -1,22 +1,22 @@
-[English](README.en.md)　/　**Start** · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
+[English](README.en.md)　/　**Start** · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · [CandyTweak](CandyTweak.md)
 
 # CandyHub
 
 **Kostenlos · Windows x64 · Ohne Anmeldung**
 
-Was möchtest du heute ausprobieren? Miss, wie flüssig dein Spiel läuft, räume Windows auf oder hol dir die Boxenmauer auf den zweiten Bildschirm. Mit **CandyHub** installierst du genau die Apps, die du dafür brauchst.
+Ruckelt dein Spiel? Startet zu viel mit Windows? In **CandyHub** installierst du **CandyTool** für Messwerte und Spielprofile oder **CandyTweak** für Windows und deine Programme. Beide Apps lassen sich einzeln starten und aktualisieren.
 
 [**CandyHub für Windows herunterladen →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Versionshinweise](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-![Meine Apps mit CandyTool, CandyTweak und CandyRacing](images/CandyHub/01-my-apps.png)
+![Meine Apps mit CandyTool und CandyTweak](images/CandyHub/01-my-apps.png)
 
-*Die Bilder zeigen Beispieldaten. Auch die Versionsnummern auf den drei App-Karten sind Beispiele.*
+*Alle Bilder zeigen die öffentliche Version 2.1.0 mit Beispieldaten.*
 
 ## CandyTool · Woher kommt der Ruckler?
 
 Die FPS sehen gut aus, aber eine Kurve im Spiel ruckelt immer wieder? Blende die Bildzeiten ein, beobachte die GPU und vergleiche zwei Durchläufe. Dein Spielprofil merkt sich das passende FPS-Limit.
 
-![Overlay-Galerie mit Farbauswahl und Vorschau](images/CandyTool/design.png)
+![Die Übersicht zeigt Bildzeiten, Temperaturen und aktive Profile](images/CandyTool/home.png)
 
 [**Spielprofile, DLSS, HDR, Lüfter und GPU-Tuning entdecken →**](CandyTool.md)
 
@@ -28,14 +28,6 @@ Sieh nach, welche Programme im Hintergrund laufen. Entscheide, was beim Anmelden
 
 [**Von Privatsphäre und Gaming bis zur eigenen Windows-ISO →**](CandyTweak.md)
 
-## CandyRacing · Noch eine Runde oder jetzt an die Box?
-
-Was bleibt bei der Boxeneinfahrt im Tank? Wo kommst du wieder raus? Plane deinen Stopp mit Verbrauch, Abständen und Wetter im Blick. Für **iRacing und Le Mans Ultimate**.
-
-![Pitwall in der Strategieansicht mit Tankfenster und Wetter](images/CandyRacing/pitwall-strategy-1920x1080.png)
-
-[**Overlays, Cockpits, Pitwall und Rundenanalyse ansehen →**](CandyRacing.md)
-
 ## So legst du los
 
 1. Lade [CandyHub-Setup.exe](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe) herunter. Auch für den Umstieg von einer älteren Version reicht dieses Setup.
@@ -46,6 +38,4 @@ Was bleibt bei der Boxeneinfahrt im Tank? Wo kommst du wieder raus? Plane deinen
 
 ---
 
-**Aktuelle Version**　2.0.0 für alle vier Apps · [Änderungen](https://github.com/CandyManHype/CandyHub-Rust/releases/tag/v2.0.0)
-
-**Bildschirmaufnahmen aus**　2.0.0
+**Aktuelle Version**　2.1.0 für CandyHub, CandyTool und CandyTweak · [Änderungen](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)

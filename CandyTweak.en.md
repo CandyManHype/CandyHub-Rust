@@ -1,8 +1,10 @@
-[Deutsch](CandyTweak.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · **CandyTweak** · [CandyRacing](CandyRacing.en.md)
+[Deutsch](CandyTweak.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · **CandyTweak**
 
-# CandyTweak 2.0.0
+# CandyTweak 2.1.0
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
+
+Select **Windows**, **Programs**, **Care** or **Custom ISO** at the bottom, then pick a page on the left. Open **Overview** for profiles and quick access.
 
 ## What changed on your PC?
 
@@ -66,4 +68,4 @@ After installation, open **My apps** in CandyHub.
 
 [**Download CandyHub for Windows →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · **CandyTweak** · [CandyRacing](CandyRacing.en.md)
+[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · **CandyTweak**

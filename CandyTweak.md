@@ -1,8 +1,10 @@
-[English](CandyTweak.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · **CandyTweak** · [CandyRacing](CandyRacing.md)
+[English](CandyTweak.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · **CandyTweak**
 
-# CandyTweak 2.0.0
+# CandyTweak 2.1.0
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
+
+Wähle unten **Windows**, **Programme**, **Pflege** oder **Eigene ISO** und dann links die passende Seite. Über die **Übersicht** erreichst du deine Profile und den Schnellzugriff.
 
 ## Was hat sich auf deinem PC verändert?
 
@@ -66,4 +68,4 @@ In den Einstellungen wählst du Erscheinungsbild, Katalog-Updates und wann Candy
 
 [**CandyHub für Windows herunterladen →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Versionshinweise](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-[Start](README.md) · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · **CandyTweak** · [CandyRacing](CandyRacing.md)
+[Start](README.md) · [CandyHub](CandyHub.md) · [CandyTool](CandyTool.md) · **CandyTweak**

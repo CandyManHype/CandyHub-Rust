@@ -1,6 +1,6 @@
-[Deutsch](CandyTweak-Catalog.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
+[Deutsch](CandyTweak-Catalog.md)　/　[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md)
 
-# CandyTweak 1.2.2 · Settings
+# CandyTweak 2.1.0 · Settings
 
 These are the bundled Windows tweaks. Use **Ctrl + F** to find a term and open the entry in CandyTweak for details and warnings. Availability varies with Windows versions and catalogue updates.
 
@@ -164,4 +164,4 @@ After installation, open **My apps** in CandyHub.
 
 [**Download CandyHub for Windows →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
+[Home](README.en.md) · [CandyHub](CandyHub.en.md) · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md)

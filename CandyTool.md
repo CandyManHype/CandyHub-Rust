@@ -1,8 +1,14 @@
-[English](CandyTool.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
+[English](CandyTool.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md)
 
-# CandyTool 2.0.0
+# CandyTool 2.1.0
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
+
+## Dein erster Blick auf die Messwerte
+
+CandyTool startet in der **Übersicht**. Links siehst du den Systemcheck und deine Schnellzugriffe, in der Mitte den Verlauf der Messwerte und rechts die aktiven Profile. Scrolle in der unteren Leiste zur Seite, um alle Bereiche zu erreichen.
+
+![Übersicht mit Verlauf und unterer Leiste](images/CandyTool/home.png)
 
 ## Was passiert zwischen zwei Bildern?
 
@@ -14,11 +20,15 @@ Die Bildrate ist hoch und trotzdem stockt es? Auch bei einem guten Durchschnitt 
 
 ## Monitoring
 
+![Sensorstatus mit aktuellem Wert, Minimum, Maximum und Durchschnitt](images/CandyTool/monitor.png)
+
 Behalte Temperaturen, Taktraten und FPS in einem eigenen Fenster im Blick. Unter Windows zeigt dir der Sensorstatus zu Beginn alle Gruppen in einer Tabelle, im Spiel erscheint die Ansicht „Spiegel“. Wähle eine andere Vorlage oder ordne Kacheln, Beschriftungen und Kurven selbst an. Speichere je eine Ansicht für Windows und zum Spielen. CandyTool kann automatisch zwischen beiden wechseln. Solange das Fenster offen ist, holst du es über sein Symbol im Infobereich neben der Uhr nach vorn.
 
 ## Dein Overlay, vom schmalen Balken bis zur Kachelansicht
 
-![Telemetrieleiste mit CPU, GPU, RAM und FPS](images/CandyTool/overlay_03_Telemetrie.png)
+Öffne **Overlay** und grenze die Liste links über die Suche oder die Komponentenfilter ein. Die Vorschau bleibt sichtbar, auch wenn das Overlay im Spiel ausgeschaltet ist. So sieht das neue Design **Messstand** aus.
+
+![Messstand mit CPU, GPU, RAM und FPS](images/CandyTool/workbench.png)
 
 Wähle Sensoren für CPU, GPU, Arbeitsspeicher, Bildrate und DLSS aus. Sortiere sie, passe Namen, Warnschwellen und Darstellung an und speichere verschiedene Sensor-Sets. So kann beim Spielen eine Zeile reichen, während du beim Testen auch Hotspot, Leistungsaufnahme und VRAM siehst.
 
@@ -57,7 +67,7 @@ Für das Rennspiel möchtest du ein festes Limit, für dein nächstes Abenteuer 
 
 ## Was braucht dein PC?
 
-Der **Systemcheck** zeigt fehlende Komponenten und Berechtigungen. GPU-Werte, CPU-Auslastung, RAM und FPS funktionieren auch ohne PawnIO. Für CPU-Temperatur, CPU-Leistung, Mainboard-Werte und die Steuerung von Mainboard-Lüftern und Pumpe brauchst du den PawnIO-Treiber. Hardware, Treiber, Spiel und Bildschirm bestimmen, welche Optionen verfügbar sind.
+Der **Systemcheck** links in der Übersicht zeigt fehlende Komponenten und Berechtigungen. GPU-Werte, CPU-Auslastung, RAM und FPS funktionieren auch ohne PawnIO. Für CPU-Temperatur, CPU-Leistung, Mainboard-Werte und die Steuerung von Mainboard-Lüftern und Pumpe brauchst du den PawnIO-Treiber. Hardware, Treiber, Spiel und Bildschirm bestimmen, welche Optionen verfügbar sind.
 
 In den Einstellungen findest du Treiberhilfe, Autostart, Tastenkürzel, Datenexport, Import und Zurücksetzen. Für Erkennungsprobleme gibt es eigene Diagnosen für Lüfter und RGB.
 
@@ -67,4 +77,4 @@ In den Einstellungen findest du Treiberhilfe, Autostart, Tastenkürzel, Datenexp
 
 [**CandyHub für Windows herunterladen →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Versionshinweise](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md) · [CandyRacing](CandyRacing.md)
+[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md)

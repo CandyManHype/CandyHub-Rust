@@ -1,22 +1,21 @@
-[Deutsch](CandyHub.md)　/　[Home](README.en.md) · **CandyHub** · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
+[Deutsch](CandyHub.md)　/　[Home](README.en.md) · **CandyHub** · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md)
 
-# CandyHub 2.0.0
+# CandyHub 2.1.0
 
 **Windows x64 · Free via CandyHub · Screenshots use sample data**
 
 ## Your apps in one place
 
-Just want to compare laps? Install CandyRacing. If you later want to investigate a frame rate drop on the starting grid, add CandyTool from the same screen.
+Select **My apps** at the bottom. Choose CandyTool or CandyTweak on the left to see its status and available actions on the right.
 
-![The three app cards in My apps](images/CandyHub/01-my-apps.en.png)
+![CandyTool and CandyTweak in My apps](images/CandyHub/01-my-apps.en.png)
 
-**My apps** shows the installation status of each app. Install, open and update each one independently. Closing CandyHub leaves running apps open. The version numbers on the cards are examples.
+Click **Install** to add an app. Once installed, use **Open** or **Update** on its card. Closing CandyHub leaves running apps open.
 
 Drag a card by its handle or logo to change the order. Drop it to save, or press Esc to cancel.
 
 - [CandyTool](CandyTool.en.md) for sensors, game profiles and hardware
 - [CandyTweak](CandyTweak.en.md) for Windows, apps and installation media
-- [CandyRacing](CandyRacing.en.md) for race overlays and telemetry
 
 ## Update on your schedule
 
@@ -40,4 +39,4 @@ After installation, open **My apps** in CandyHub.
 
 [**Download CandyHub for Windows →**](https://github.com/CandyManHype/CandyHub-Rust/releases/latest/download/CandyHub-Setup.exe)　·　[Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
 
-[Home](README.en.md) · **CandyHub** · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md) · [CandyRacing](CandyRacing.en.md)
+[Home](README.en.md) · **CandyHub** · [CandyTool](CandyTool.en.md) · [CandyTweak](CandyTweak.en.md)
