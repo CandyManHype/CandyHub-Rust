@@ -10,7 +10,7 @@ Does your game stutter? Do too many apps start with Windows? Use **CandyHub** to
 
 ![My apps with CandyTool and CandyTweak](images/CandyHub/01-my-apps.en.png)
 
-*All screenshots show the public 2.1.0 release with sample data.*
+*All screenshots show the public releases with sample data.*
 
 ## CandyTool · What caused that stutter?
 
@@ -38,4 +38,4 @@ See what is running in the background. Choose what launches at sign-in, which ap
 
 ---
 
-**Current release**　2.1.0 for CandyHub, CandyTool and CandyTweak · [Release notes](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
+**Current releases**　CandyTool 2.1.1 · CandyHub and CandyTweak 2.1.0 · [Release notes for 2.1.0](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)

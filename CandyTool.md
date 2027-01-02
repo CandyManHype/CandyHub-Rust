@@ -1,12 +1,12 @@
 [English](CandyTool.en.md)　/　[Start](README.md) · [CandyHub](CandyHub.md) · **CandyTool** · [CandyTweak](CandyTweak.md)
 
-# CandyTool 2.1.0
+# CandyTool 2.1.1
 
 **Windows x64 · Kostenlos über CandyHub · Bilder mit Beispieldaten**
 
 ## Dein erster Blick auf die Messwerte
 
-CandyTool startet in der **Übersicht**. Links siehst du den Systemcheck und deine Schnellzugriffe, in der Mitte den Verlauf der Messwerte und rechts die aktiven Profile. Scrolle in der unteren Leiste zur Seite, um alle Bereiche zu erreichen.
+CandyTool startet in der **Übersicht**. Links siehst du den Systemcheck und deine Schnellzugriffe, in der Mitte den Verlauf der Messwerte und rechts die aktiven Profile. Scrolle in der unteren Leiste zur Seite, um alle Bereiche zu erreichen. **Fehler melden** und **Feedback geben** findest du auf jeder Seite unten rechts.
 
 ![Übersicht mit Verlauf und unterer Leiste](images/CandyTool/home.png)
 
@@ -48,6 +48,7 @@ Für das Rennspiel möchtest du ein festes Limit, für dein nächstes Abenteuer 
 
 - **Bildrate und Monitor.** Setze ein globales oder individuelles Limit, orientiere dich an der Bildwiederholrate oder lasse die FPS frei. Für unterstützte Systeme gibt es NVIDIA-Treiberlimits, RTSS und Optionen für G-SYNC, V-Sync und Bildverdopplung (LFC).
 - **Alle Spiele auf einen Blick.** Wähle FPS-Limit, HDR sowie Modell und DLSS-Version für jedes Spiel direkt in einer Tabelle.
+- **Spiele ohne Launcher.** CandyTool findet sie von selbst, wenn sie in einem Ordner „Games“ oder „Spiele“ direkt auf einer Festplatte oder SSD liegen, zum Beispiel in `D:\Games`. Liegt ein Spiel woanders, trage seinen Ordner unter **DLSS & Upscaler** bei **Eigene Ordner** ein. Danach steht es auch im FPS-Limiter.
 - **HDR.** Aktiviere HDR für ausgewählte Spiele oder schalte es manuell um. Wähle den Bildschirm und lege fest, was nach Spielende passieren soll.
 - **DLSS, FSR und XeSS.** Prüfe Spielordner und Versionen, tausche unterstützte Upscaler-Dateien und stelle Originale wieder her. Für NVIDIA gibt es außerdem Treibervorgaben für Super Resolution, Ray Reconstruction und Frame Generation. Über **Profil einrichten** wählst du eigene NVIDIA-Vorgaben, ohne Spieldateien zu ändern. Der Dateitausch bei Anti-Cheat ist standardmäßig aus. Die Freigabe gilt für alle geschützten Spiele, jeden Tausch bestätigst du einzeln. Beachte die Spielregeln.
 

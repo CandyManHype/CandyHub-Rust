@@ -10,7 +10,7 @@ Ruckelt dein Spiel? Startet zu viel mit Windows? In **CandyHub** installierst du
 
 ![Meine Apps mit CandyTool und CandyTweak](images/CandyHub/01-my-apps.png)
 
-*Alle Bilder zeigen die öffentliche Version 2.1.0 mit Beispieldaten.*
+*Alle Bilder zeigen die öffentlichen Versionen mit Beispieldaten.*
 
 ## CandyTool · Woher kommt der Ruckler?
 
@@ -38,4 +38,4 @@ Sieh nach, welche Programme im Hintergrund laufen. Entscheide, was beim Anmelden
 
 ---
 
-**Aktuelle Version**　2.1.0 für CandyHub, CandyTool und CandyTweak · [Änderungen](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
+**Aktuelle Versionen**　CandyTool 2.1.1 · CandyHub und CandyTweak 2.1.0 · [Änderungen in 2.1.0](https://github.com/CandyManHype/CandyHub-Rust/releases/latest)
